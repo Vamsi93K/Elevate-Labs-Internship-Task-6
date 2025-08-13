@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Contact Me</h2>
+
+<p>If you'd like to collaborate, hire, or just say hello, feel free to reach out through the form or directly via:</p>
+
+<div class="contact-details">
+    <p><strong>Email:</strong> <a href="mailto:vamsikrishnabajjuri3@gmail.com">vamsikrishnabajjuri3@gmail.com</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+917842042703">+91 78420 42703</a></p>
+    <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/vamsi-krishna-bajjuri" target="_blank">linkedin.com/in/vamsi-krishna-bajjuri</a></p>
+</div>
+
+<form method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+</form>
+
+{% if submissions %}
+    <h3>Thank you for reaching out!</h3>
+    <ul>
+        {% for submission in submissions %}
+            <li><strong>{{ submission.name }}</strong>: {{ submission.message }}</li>
+        {% endfor %}
+    </ul>
+{% endif %}
+{% endblock %}
