@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="hero">
+    <h1>Hi, I'm Vamsi Krishna Bajjuri</h1>
+    <p>Backend Developer | Data Analyst | Intelligent Automation Enthusiast</p>
+    <a href="{{ url_for('projects') }}" class="btn">View My Work</a>
+</section>
+
+<section class="about">
+    <h2>About Me</h2>
+    <p>
+        I'm a results-driven software engineer passionate about building scalable backend systems and intelligent data solutions.
+        With hands-on experience in Python, SQL, and Django, I’ve delivered impactful projects in healthcare analytics and recruitment automation.
+        I thrive in agile environments and focus on performance, clean architecture, and user-centric design.
+    </p>
+</section>
+
+<section class="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+        <span>Python</span><span>SQL</span><span>Django</span><span>Flask</span><span>HTML/CSS</span>
+        <span>JavaScript</span><span>Pandas</span><span>NumPy</span><span>Git</span><span>GitHub</span>
+        <span>MySQL</span><span>VS Code</span><span>Postman</span><span>Data Cleaning</span><span>Feature Engineering</span>
+    </div>
+</section>
+
+<section class="education">
+    <h2>Education</h2>
+    <ul class="timeline">
+        <li>
+            <strong>BTech in Computer Science</strong><br>
+            Kalasalingam Academy of Research and Education 2022–2026<br>
+            CGPA: 8.15
+        </li>
+    </ul>
+</section>
+
+<section class="certifications">
+    <h2>Certifications</h2>
+    <ul>
+        <li>Data Management System (DBMS) – CodeChef 2024</li>
+    </ul>
+</section>
+{% endblock %}
